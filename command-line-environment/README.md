@@ -1,6 +1,6 @@
 # Занятие 2: Окружение командной строки (`command-line-environment`)
 
-Разделы **1–4** проверены в Ubuntu (WSL 2). Разделы **5–8** — на самостоятельную практику.
+Разделы **1–4** проверены в Ubuntu (WSL 2).
 
 ---
 
@@ -57,24 +57,3 @@
 * **`wait` и `pidwait`:**
   `sleep 60 & wait; ls` ждёт только дочерний процесс.
   Для чужого PID — [`pidwait.sh`](./pidwait.sh) (`source ./pidwait.sh`): крутит `kill -0 "$pid"` (проверяет, жив ли процесс) с `sleep 1`.
-
-
----
-
-
-## 5–8. Самостоятельно
-
-* **5 (Поиск самого свежего файла):**
-  `find . -type f -printf '%T@ %p\n' | sort -n | tail -n 1`
-
-
-* **6 (`tmux`):**
-  `sudo apt install tmux`, префикс `Ctrl-b`, настройки в `~/.tmux.conf`.
-
-
-* **7 (`dotfiles`):**
-  `alias dc='cd'` в `~/.bashrc`, анализ `history`, свой git-репозиторий с `install.sh` на `ln -sf`.
-
-
-* **8 (SSH):**
-  `ssh-keygen -a 100 -t ed25519`, `~/.ssh/config` (`LocalForward 9999 localhost:8888`), `ssh-copy-id`, `sshd_config`, `mosh`, `ssh -N -f`.
