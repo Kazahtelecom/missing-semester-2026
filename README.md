@@ -5,4 +5,4 @@
 ## Структура
 
 * [`course-shell/`](./course-shell/README.md) — Занятие 1: Обзор курса и введение в командную оболочку (18 упражнений + проверенные bash-скрипты).
-* [`command-line-environment/`](./command-line-environment/README.md) — Занятие 2: Окружение командной строки (разделы 1–4: аргументы, `marco`/`polo`, коды возврата, управление заданиями и `pidwait`).
+* [`command-line-environment/`](./command-line-environment/README.md) — Занятие 2: Окружение командной строки (разделы 1–5 и 8: аргументы, `marco`/`polo`, коды возврата, `pidwait`, свежие файлы и SSH).
